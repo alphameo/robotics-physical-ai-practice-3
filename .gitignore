@@ -10,6 +10,7 @@ dist/
 .venv
 venv/
 .env
+.mypy_cache/
 
 # Данные и модели
 dataset/
